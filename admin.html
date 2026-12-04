@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html class="wide wow-animation" lang="tr">
+  <head>
+    <title>Admin Paneli | Saha Bizim - Halı Saha Rezervasyon Platformu</title>
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="description" content="Saha Bizim - Türkiye genelindeki halı sahaları listeleyen online saatlik halı saha randevu platformu.">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Kanit:300,400,500,500i,600,900%7CRoboto:400,900&amp;subset=latin-ext">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ozel.css">
+    <style>.ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}</style>
+  </head>
+  <body>
+    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="Eski bir tarayıcı kullanıyorsunuz. Lütfen tarayıcınızı güncelleyin."></a></div>
+    <div class="preloader">
+      <div class="preloader-body">
+        <div class="preloader-item"></div>
+      </div>
+    </div>
+    <div class="page">
+      <header class="section page-header rd-navbar-dark">
+        <div class="rd-navbar-wrap">
+          <nav class="rd-navbar rd-navbar-classic" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fixed" data-md-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-layout="rd-navbar-fixed" data-lg-device-layout="rd-navbar-fixed" data-xl-hover-on="true" data-xxl-hover-on="true" data-xl-layout="rd-navbar-static" data-xl-device-layout="rd-navbar-static" data-xxl-layout="rd-navbar-static" data-xxl-device-layout="rd-navbar-static" data-lg-stick-up-offset="166px" data-xl-stick-up-offset="166px" data-xxl-stick-up-offset="166px" data-lg-stick-up="true" data-xl-stick-up="true" data-xxl-stick-up="true">
+            <div class="rd-navbar-panel">
+              <button class="rd-navbar-toggle" data-rd-navbar-toggle=".rd-navbar-main" aria-label="Menüyü aç"><span></span></button>
+            </div>
+            <div class="rd-navbar-main">
+              <div class="rd-navbar-main-top">
+                <div class="rd-navbar-main-container container">
+                  <div class="rd-navbar-brand"><a class="brand" href="index.html"><img class="brand-logo " src="images/logo-seffaf.png" alt="Saha Bizim logosu" width="126" height="119"/></a>
+                  </div>
+                  <div class="ust-marka-yazisi">
+                    <p class="ust-marka-adi">Saha <span>Bizim</span></p>
+                    <p class="ust-marka-alt">Türkiye Geneli Halı Saha Rezervasyonu</p>
+                  </div>
+                </div>
+              </div>
+              <div class="rd-navbar-main-bottom rd-navbar-darker">
+                <div class="rd-navbar-main-container container">
+                  <ul class="rd-navbar-nav">
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="index.html" data-sayfa="index.html">Ana Sayfa</a></li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="hakkimizda.html" data-sayfa="hakkimizda.html">Hakkımızda</a></li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="misyon-vizyon.html" data-sayfa="misyon-vizyon.html">Misyon-Vizyon</a></li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="saha-detay.html?saha=saha1" data-sayfa="saha-detay.html">Sahalarımız</a>
+                      <ul class="rd-menu rd-navbar-dropdown" id="menuSahalarListesi">
+                        <li class="rd-dropdown-item"><a class="rd-dropdown-link" href="saha-detay.html?saha=saha1">Açık VIP Saha</a></li>
+                        <li class="rd-dropdown-item"><a class="rd-dropdown-link" href="saha-detay.html?saha=saha2">Kapalı Saha</a></li>
+                        <li class="rd-dropdown-item"><a class="rd-dropdown-link" href="saha-detay.html?saha=saha3">Kapalı Saha</a></li>
+                      </ul>
+                    </li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="duyurular.html" data-sayfa="duyurular.html">Duyurular</a></li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="istatistikler.html" data-sayfa="istatistikler.html">Sayılarla Biz</a></li>
+                    <li class="rd-nav-item"><a class="rd-nav-link" href="iletisim.html" data-sayfa="iletisim.html">İletişim</a></li>
+                  </ul>
+                  <div class="rd-navbar-main-element">
+                    <a class="button button-sm button-primary admin-buton" href="admin.html"><span class="icon mdi mdi-account-key"></span> Admin Paneli</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+      <section class="section breadcrumbs-custom sayfa-basligi">
+        <div class="container">
+          <h1>Yönetici (Admin) Paneli</h1>
+          <ul class="breadcrumbs-custom-path">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li class="active">Admin Paneli</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-md bg-gray-100" id="girisBolumu">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-5">
+              <div class="admin-kutu giris-kutusu">
+                <h5><span class="mdi mdi-lock"></span> Yönetici Girişi</h5>
+                <p class="text-muted-ozel">Bu sayfaya sadece tesis yöneticileri erişebilir.</p>
+                <form id="girisFormu">
+                  <label class="form-baslik" for="girisKullanici">Kullanıcı Adı</label>
+                  <input class="form-input" type="text" id="girisKullanici" autocomplete="username" required>
+                  <label class="form-baslik" for="girisSifre" style="margin-top: 15px;">Şifre</label>
+                  <input class="form-input" type="password" id="girisSifre" autocomplete="current-password" required>
+                  <button class="button button-primary button-block" type="submit" style="margin-top: 20px;">Giriş Yap</button>
+                </form>
+                <div id="girisMesaji" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-md bg-gray-100" id="adminIcerik" style="display: none;">
+        <div class="container">
+          <div class="admin-ust-satir">
+            <p>Hoş geldiniz, <strong>Yönetici</strong></p>
+            <button class="button button-sm button-gray-outline" type="button" onclick="cikisYap()"><span class="mdi mdi-lock"></span> Çıkış Yap</button>
+          </div>
+          <div class="row row-30">
+            <div class="col-6 col-lg-3"><div class="admin-kutu admin-ozet"><strong id="ozetSaha">0</strong>Halı Saha</div></div>
+            <div class="col-6 col-lg-3"><div class="admin-kutu admin-ozet"><strong id="ozetRandevu">0</strong>Randevu</div></div>
+            <div class="col-6 col-lg-3"><div class="admin-kutu admin-ozet"><strong id="ozetDuyuru">0</strong>Duyuru</div></div>
+            <div class="col-6 col-lg-3"><div class="admin-kutu admin-ozet"><strong id="ozetMesaj">0</strong>Gelen Mesaj</div></div>
+          </div>
+
+          <div class="tabs-custom tabs-horizontal tabs-line" id="adminSekmeleri" style="margin-top: 20px;">
+            <ul class="nav nav-tabs">
+              <li class="nav-item" role="presentation"><a class="nav-link active" href="#sekmeSahalar" data-toggle="tab">Halı Sahalar</a></li>
+              <li class="nav-item" role="presentation"><a class="nav-link" href="#sekmeRandevular" data-toggle="tab">Randevular</a></li>
+              <li class="nav-item" role="presentation"><a class="nav-link" href="#sekmeDuyurular" data-toggle="tab">Duyurular</a></li>
+              <li class="nav-item" role="presentation"><a class="nav-link" href="#sekmeKurumsal" data-toggle="tab">Kurumsal İçerik</a></li>
+              <li class="nav-item" role="presentation"><a class="nav-link" href="#sekmeMesajlar" data-toggle="tab">Mesajlar</a></li>
+            </ul>
+            <div class="tab-content">
+
+              <div class="tab-pane fade show active" id="sekmeSahalar">
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-plus"></span> Yeni Halı Saha Ekle</h5>
+                  <form id="sahaFormu">
+                    <div class="row row-20">
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="yeniSahaAd">Saha Adı *</label>
+                        <input class="form-input" type="text" id="yeniSahaAd" placeholder="Örn: 4 No'lu Açık Mini Saha" required>
+                      </div>
+                      <div class="col-md-3">
+                        <label class="form-baslik" for="yeniSahaTur">Saha Türü *</label>
+                        <select class="form-input" id="yeniSahaTur">
+                          <option value="Kapalı">Kapalı</option>
+                          <option value="Açık">Açık</option>
+                        </select>
+                      </div>
+                      <div class="col-md-3">
+                        <label class="form-baslik" for="yeniSahaUcret">Saatlik Ücret (₺) *</label>
+                        <input class="form-input" type="text" inputmode="numeric" id="yeniSahaUcret" placeholder="Örn: 1400" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="yeniSahaIl">Şehir (İl) *</label>
+                        <select class="form-input" id="yeniSahaIl" data-minimum-results-search="1" data-placeholder="Şehir seçiniz"></select>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="yeniSahaIlce">İlçe *</label>
+                        <input class="form-input" type="text" id="yeniSahaIlce" placeholder="Örn: Kadıköy" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="yeniSahaOlcu">Ölçüler *</label>
+                        <input class="form-input" type="text" id="yeniSahaOlcu" placeholder="Örn: 45 x 28 m" required>
+                      </div>
+                      <div class="col-md-6">
+                        <span class="form-baslik">Önizleme / Fotoğraf Yükle</span>
+                        <label class="foto-yukle-alani" id="fotoYukleAlani" for="yeniSahaFoto" title="Fotoğraf yüklemek için tıklayın">
+                          <img id="gorselOnizleme" src="images/halisaha-varsayilan.jpg" alt="Seçilen saha görselinin önizlemesi">
+                          <span class="foto-yukle-yazi"><span class="mdi mdi-camera"></span> Fotoğraf yüklemek için tıklayın veya sürükleyin</span>
+                        </label>
+                        <input type="file" id="yeniSahaFoto" accept="image/*" class="gizli-dosya">
+                        <div class="foto-bilgi" id="fotoBilgi">JPG, PNG veya WEBP · en fazla 5 MB (yüklemezseniz varsayılan görsel kullanılır)</div>
+                        <button class="kucuk-buton" type="button" id="fotoKaldirButonu" onclick="yuklenenFotoyuKaldir()" style="display: none; margin-top: 6px;"><span class="mdi mdi-close"></span> Yüklenen fotoğrafı kaldır</button>
+                      </div>
+                      <div class="col-12">
+                        <label class="form-baslik" for="yeniSahaAciklama">Açıklama *</label>
+                        <textarea class="form-input" id="yeniSahaAciklama" rows="3" required></textarea>
+                      </div>
+                    </div>
+                    <button class="button button-primary" type="submit" style="margin-top: 20px;">Sahayı Ekle</button>
+                  </form>
+                  <div id="sahaMesaji"></div>
+                </div>
+
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-format-list-bulleted"></span> Mevcut Sahalar</h5>
+                  <div class="table-custom-responsive">
+                    <table class="table-custom table-custom-bordered admin-tablo">
+                      <thead><tr><th>Görsel</th><th>Saha Adı</th><th>Konum</th><th>Tür</th><th>Ölçü</th><th>Ücret</th><th>İşlem</th></tr></thead>
+                      <tbody id="sahaTablosu"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="sekmeRandevular">
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-calendar-clock"></span> Kullanıcı Randevuları</h5>
+                  <p class="text-muted-ozel">Bir randevuyu iptal ettiğinizde o saat randevu sayfasında tekrar "Boş" görünür.</p>
+                  <div class="table-custom-responsive">
+                    <table class="table-custom table-custom-bordered admin-tablo">
+                      <thead><tr><th>Saha</th><th>Tarih</th><th>Saat</th><th>Ad Soyad</th><th>Telefon</th><th>Takım</th><th>Ödeme</th><th>İşlem</th></tr></thead>
+                      <tbody id="randevuTablosu"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="sekmeDuyurular">
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-bullhorn"></span> Yeni Duyuru Ekle</h5>
+                  <form id="duyuruFormu">
+                    <div class="row row-20">
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="duyuruBaslik">Başlık *</label>
+                        <input class="form-input" type="text" id="duyuruBaslik" required>
+                      </div>
+                      <div class="col-md-3">
+                        <label class="form-baslik" for="duyuruKategori">Kategori</label>
+                        <select class="form-input" id="duyuruKategori">
+                          <option value="Duyuru">Duyuru</option>
+                          <option value="Kampanya">Kampanya</option>
+                          <option value="Turnuva">Turnuva</option>
+                        </select>
+                      </div>
+                      <div class="col-md-3">
+                        <label class="form-baslik" for="duyuruTarih">Tarih *</label>
+                        <input class="form-input" type="date" id="duyuruTarih" required>
+                      </div>
+                      <div class="col-12">
+                        <label class="form-baslik" for="duyuruIcerik">İçerik *</label>
+                        <textarea class="form-input" id="duyuruIcerik" rows="4" required></textarea>
+                      </div>
+                      <div class="col-12">
+                        <label class="form-baslik" for="duyuruDosyalar"><span class="mdi mdi-paperclip"></span> Dosya Ekle (PDF, Word, Resim — birden fazla seçilebilir)</label>
+                        <input class="form-input" type="file" id="duyuruDosyalar" accept=".pdf,.doc,.docx,image/*" multiple>
+                        <small class="text-muted-ozel">İzin verilen türler: .pdf, .doc, .docx, .jpg, .png. (Sunucu olmadığı için sadece dosya adı ve türü kaydedilir.)</small>
+                      </div>
+                    </div>
+                    <button class="button button-primary" type="submit" style="margin-top: 20px;">Duyuruyu Yayınla</button>
+                  </form>
+                  <div id="duyuruMesaji"></div>
+                </div>
+
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-format-list-bulleted"></span> Yayındaki Duyurular</h5>
+                  <div class="table-custom-responsive">
+                    <table class="table-custom table-custom-bordered admin-tablo">
+                      <thead><tr><th>Tarih</th><th>Başlık</th><th>Kategori</th><th>Ekli Dosyalar</th><th>İşlem</th></tr></thead>
+                      <tbody id="duyuruTablosu"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="sekmeKurumsal">
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-pencil"></span> Hakkımızda ve Misyon-Vizyon Metinleri</h5>
+                  <form id="kurumsalFormu">
+                    <label class="form-baslik" for="kurumsalHakkimizda">Hakkımızda Metni (her satır bir paragraf olur)</label>
+                    <textarea class="form-input" id="kurumsalHakkimizda" rows="6"></textarea>
+                    <div class="row row-20" style="margin-top: 5px;">
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="kurumsalMisyon">Misyonumuz</label>
+                        <textarea class="form-input" id="kurumsalMisyon" rows="4"></textarea>
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-baslik" for="kurumsalVizyon">Vizyonumuz</label>
+                        <textarea class="form-input" id="kurumsalVizyon" rows="4"></textarea>
+                      </div>
+                    </div>
+                    <button class="button button-primary" type="submit" style="margin-top: 20px;"><span class="mdi mdi-content-save"></span> Kaydet</button>
+                    <a class="button button-gray-outline" href="hakkimizda.html" target="_blank" style="margin-top: 20px;">Hakkımızda Sayfasını Gör</a>
+                  </form>
+                  <div id="kurumsalMesaji"></div>
+                </div>
+              </div>
+
+              <div class="tab-pane fade" id="sekmeMesajlar">
+                <div class="admin-kutu">
+                  <h5><span class="mdi mdi-message-text"></span> Şikayet ve Öneri Mesajları</h5>
+                  <div class="table-custom-responsive">
+                    <table class="table-custom table-custom-bordered admin-tablo">
+                      <thead><tr><th>Takip No</th><th>Tarih</th><th>Gönderen</th><th>Tür</th><th>Başlık</th><th>İçerik</th></tr></thead>
+                      <tbody id="mesajTablosu"></tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer class="section footer-classic footer-classic-dark context-dark">
+        <div class="footer-classic-main">
+          <div class="container">
+            <div class="row row-50">
+              <div class="col-lg-5 text-center text-sm-left">
+                <article class="unit unit-sm-horizontal unit-middle justify-content-center justify-content-sm-start footer-classic-info">
+                  <div class="unit-left"><a class="brand brand-md" href="index.html"><img class="brand-logo " src="images/logo-seffaf.png" alt="Saha Bizim logosu" width="126" height="119"/></a>
+                  </div>
+                  <div class="unit-body">
+                    <p>Saha Bizim; Türkiye'nin her yerindeki halı sahaları tek bir platformda buluşturur. Sahaları inceleyin, boş saatleri görün ve online randevunuzu birkaç tıklamayla oluşturun.</p>
+                  </div>
+                </article>
+                <ul class="list-inline list-inline-bordered list-inline-bordered-lg">
+                  <li>
+                    <div class="unit unit-horizontal unit-middle">
+                      <div class="unit-left"><span class="icon mdi mdi-phone footer-ikon"></span></div>
+                      <div class="unit-body">
+                        <h6>Telefon</h6><a class="link" href="tel:+908500000000">0850 000 00 00</a>
+                      </div>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="unit unit-horizontal unit-middle">
+                      <div class="unit-left"><span class="icon mdi mdi-email-outline footer-ikon"></span></div>
+                      <div class="unit-body">
+                        <h6>E-posta</h6><a class="link" href="mailto:info@sahabizim.com.tr">info@sahabizim.com.tr</a>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+                <div class="group-md group-middle">
+                  <div class="group-item">
+                    <ul class="list-inline list-inline-xs">
+                      <li><a class="icon icon-corporate fa fa-facebook" href="https://www.facebook.com/" target="_blank" aria-label="Facebook sayfamız"></a></li>
+                      <li><a class="icon icon-corporate fa fa-twitter" href="https://twitter.com/" target="_blank" aria-label="X (Twitter) hesabımız"></a></li>
+                      <li><a class="icon icon-corporate fa fa-instagram" href="https://www.instagram.com/" target="_blank" aria-label="Instagram hesabımız"></a></li>
+                      <li><a class="icon icon-corporate fa fa-youtube-play" href="https://www.youtube.com/" target="_blank" aria-label="YouTube kanalımız"></a></li>
+                    </ul>
+                  </div><a class="button button-sm button-gray-outline" href="iletisim.html">Bize Ulaşın</a>
+                </div>
+              </div>
+              <div class="col-sm-12 col-lg-7">
+                <h5>Hizmet Bölgesi</h5>
+                <div class="divider-small divider-secondary"></div>
+                <address class="footer-adres">
+                  <span class="icon mdi mdi-map-marker"></span>
+                  Türkiye geneli · 81 ilde hizmet<br>Online halı saha rezervasyon platformu
+                </address>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-classic-aside footer-classic-darken">
+          <div class="container">
+            <div class="layout-justify">
+              <p class="rights"><span>Saha Bizim Halı Saha Rezervasyon Platformu</span><span>&nbsp;&copy;&nbsp;</span><span class="copyright-year"></span><span>.&nbsp;</span><span>Tasarım: <strong class="tasarimci">Ad Soyad - Öğrenci No: 230000000</strong></span></p>
+              <nav class="nav-minimal" aria-label="Alt menü">
+                <ul class="nav-minimal-list">
+                  <li><a href="index.html">Ana Sayfa</a></li>
+                  <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                  <li><a href="duyurular.html">Duyurular</a></li>
+                  <li><a href="istatistikler.html">Sayılarla Biz</a></li>
+                  <li><a href="iletisim.html">İletişim</a></li>
+                  <li><a href="admin.html">Admin</a></li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <div class="snackbars" id="form-output-global"></div>
+    <script src="js/veri.js"></script>
+    <script src="js/ortak.js"></script>
+    <script src="js/admin.js"></script>
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
